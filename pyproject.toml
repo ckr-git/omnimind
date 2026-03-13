@@ -1,0 +1,7 @@
+[project]
+name = "omnimind"
+version = "0.1.0"
+description = "Omnimind - 模块化AI Agent框架"
+requires-python = ">=3.10"
+
+[project.dependencies]

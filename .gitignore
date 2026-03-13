@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Runtime data (large files)
+omnimind_experience.json
+omnimind_memory.json
+omnimind_memory_vectors.json
+data/notes.db
+data/vectors.json
+
+# System
+nul
+.DS_Store
+*.log
